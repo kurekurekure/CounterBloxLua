@@ -1,4 +1,3 @@
-
 config = _G.counterblox_config or {
     urls = {
         DXLibUI = "https://raw.githubusercontent.com/B0NBunny/DXLibUI/refs/heads/main/main.lua";
@@ -996,3 +995,4 @@ end
 if _G.MolotovRadiusESP then
     _G.MolotovRadiusESP()
 end
+
